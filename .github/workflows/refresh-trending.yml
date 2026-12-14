@@ -1,0 +1,104 @@
+name: 更新 GitHub 本周热门
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 4 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-github-trending
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: 读取 GitHub 本周热门仓库
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime, timezone
+          from email.utils import parsedate_to_datetime
+          import json
+          from pathlib import Path
+          import re
+          import time
+          from urllib.request import Request, urlopen
+
+          SOURCE = 'https://github.com/trending?since=weekly'
+          TARGET = Path('cn/trending.json')
+
+          def parse_weekly_page(page):
+              summaries = re.findall(
+                  r'<summary\b[^>]*class="select-menu-button btn-link"[^>]*>(.*?)</summary>',
+                  page, re.S,
+              )
+              filters = [' '.join(re.sub(r'<[^>]+>', ' ', text).split()) for text in summaries[:3]]
+              if filters != ['Spoken Language: Any', 'Language: Any', 'Date range: This week']:
+                  raise ValueError(f'Unexpected Trending filters: {filters!r}')
+              selected = re.findall(
+                  r'<a\b[^>]*class="js-selected-navigation-item selected subnav-item"[^>]*>([^<]*)</a>',
+                  page,
+              )
+              if [label.strip() for label in selected] != ['Repositories']:
+                  raise ValueError('The Repositories tab is not selected.')
+              rows = re.findall(r'<article\b[^>]*class="Box-row"[^>]*>(.*?)</article>', page, re.S)
+              items = []
+              for row in rows[:10]:
+                  name = re.search(r'<h2\b[^>]*>\s*<a\b[^>]*\shref="/([\w.-]+/[\w.-]+)"', row, re.S | re.ASCII)
+                  stars = re.search(r'([\d,]+)\s+stars this week', row)
+                  if not name or not stars:
+                      raise ValueError('A Trending row is missing its repository name or weekly stars.')
+                  items.append({
+                      'repository': name[1],
+                      'weekly_stars': int(stars[1].replace(',', '')),
+                  })
+              if len(items) != 10 or len({item['repository'].lower() for item in items}) != 10:
+                  raise ValueError('Expected ten distinct repositories.')
+              return items
+
+          request = Request(SOURCE, headers={
+              'User-Agent': 'Mozilla/5.0 (compatible; GitStart-Hub/1.0)',
+              'Accept': 'text/html',
+              'Accept-Language': 'en-US,en;q=0.9',
+              'Cache-Control': 'no-cache',
+          })
+          for attempt in range(3):
+              try:
+                  with urlopen(request, timeout=20) as response:
+                      response_date = response.headers.get('Date')
+                      if not response_date:
+                          raise ValueError('GitHub response is missing a Date header.')
+                      age = datetime.now(timezone.utc) - parsedate_to_datetime(response_date)
+                      if not -300 <= age.total_seconds() <= 900:
+                          raise ValueError(f'GitHub response timestamp is stale: {response_date}')
+                      items = parse_weekly_page(response.read().decode('utf-8'))
+                  break
+              except (OSError, ValueError) as error:
+                  if attempt == 2:
+                      raise
+                  print(f'Attempt {attempt + 1}: {error}', flush=True)
+                  time.sleep(4)
+          data = {
+              'source': SOURCE,
+              'collected_at': datetime.now(timezone.utc).isoformat(timespec='seconds'),
+              'repositories': items,
+          }
+          TARGET.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          PY
+      - name: 保存已核实的榜单
+        shell: bash
+        run: |
+          git add -- cn/trending.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m '更新 GitHub 本周热门仓库'
+          git push origin HEAD
