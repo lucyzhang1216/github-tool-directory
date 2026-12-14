@@ -1,0 +1,46 @@
+{
+  "source": "https://github.com/trending?since=weekly",
+  "collected_at": "2026-12-14T11:24:36+00:00",
+  "repositories": [
+    {
+      "repository": "magnitudedev/magnitude",
+      "weekly_stars": 8800
+    },
+    {
+      "repository": "mksglu/context-mode",
+      "weekly_stars": 3596
+    },
+    {
+      "repository": "langbot-app/LangBot",
+      "weekly_stars": 4981
+    },
+    {
+      "repository": "RinDig/icm-architect",
+      "weekly_stars": 5251
+    },
+    {
+      "repository": "BitterSecurity/Decepticon",
+      "weekly_stars": 3924
+    },
+    {
+      "repository": "jesdga95/basalt",
+      "weekly_stars": 3397
+    },
+    {
+      "repository": "koala73/worldmonitor",
+      "weekly_stars": 2340
+    },
+    {
+      "repository": "stablyai/orca",
+      "weekly_stars": 19830
+    },
+    {
+      "repository": "Niko1221/Strata",
+      "weekly_stars": 9653
+    },
+    {
+      "repository": "PurpleDoubleD/locally-uncensored",
+      "weekly_stars": 3362
+    }
+  ]
+}

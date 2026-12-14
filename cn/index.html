@@ -93,6 +93,7 @@
                     </div>
                 </header>
                 <ul id="main-menu" class="main-menu">
+                    <li class="gitstart-nav-item"><a href="#github-basics" class="smooth"><i class="linecons-tag"></i><span class="title">GitHub 入门</span></a></li>
                     <li class="gitstart-nav-item"><a href="#ai-coding" class="smooth"><i class="linecons-tag"></i><span class="title">AI 编程出海</span></a></li>
                     <li class="gitstart-nav-item"><a href="#overseas-social" class="smooth"><i class="linecons-tag"></i><span class="title">海外社媒</span></a></li>
                     <li class="gitstart-nav-item"><a href="#ai-club" class="smooth"><i class="linecons-tag"></i><span class="title">AI 俱乐部</span></a></li>
@@ -339,7 +340,79 @@
 
             </nav>
             <h1>GitStart Hub</h1>
-            <p>给中文新手的 AI 编程出海、海外社媒和学习社区导航。</p>
+            <p>给中文新手的 GitHub、AI 编程出海、海外社媒和学习社区导航。</p>
+            <section class="gitstart-section" id="github-basics" aria-labelledby="github-basics-title">
+                <h2 id="github-basics-title">GitHub 入门</h2>
+                <p>看懂仓库、给项目点星标，再用热门榜发现值得试的工具。</p>
+                <div class="gitstart-grid">
+                    <a class="gitstart-card" href="https://docs.github.com/zh/get-started/start-your-journey/hello-world" target="_blank" rel="noopener noreferrer">
+                        <strong>GitHub 中文入门</strong>
+                        <span>跟着官方练习建仓库、改文件、提交第一次更改。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://docs.github.com/zh/get-started/exploring-projects-on-github/saving-repositories-with-stars" target="_blank" rel="noopener noreferrer">
+                        <strong>用星标收藏项目</strong>
+                        <span>看到想试的仓库就点 Star，回到 Stars 页面可以找到它。</span>
+                    </a>
+                </div>
+
+                <h3>我的收藏</h3>
+                <p>手动挑选值得回看的项目。</p>
+                <div class="gitstart-grid">
+                    <a class="gitstart-card" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">
+                        <strong>OpenUI</strong>
+                        <span>把 AI 回答显示成表格或表单，适合做关键词分组的小工具。</span>
+                    </a>
+                </div>
+
+                <h3>GitHub 本周热门</h3>
+                <p>每天更新，按官方周榜页面的顺序显示前十名。<a href="https://github.com/trending?since=weekly" target="_blank" rel="noopener noreferrer">查看 GitHub 官方周榜</a></p>
+                <p id="github-trending-status" role="status">正在读取最近一次榜单…</p>
+                <ol id="github-trending-list"></ol>
+            </section>
+            <script>
+                (async function () {
+                    const status = document.getElementById('github-trending-status');
+                    const list = document.getElementById('github-trending-list');
+                    const sources = ['https://raw.githubusercontent.com/lucyzhang1216/github-tool-directory/master/cn/trending.json'];
+                    if (location.protocol !== 'file:') sources.push('trending.json');
+                    let data;
+                    for (const source of sources) {
+                        try {
+                            const response = await fetch(source, { cache: 'no-cache' });
+                            if (!response.ok) continue;
+                            const candidate = await response.json();
+                            if (!Array.isArray(candidate.repositories) || candidate.repositories.length !== 10 ||
+                                !Number.isFinite(Date.parse(candidate.collected_at)) ||
+                                !candidate.repositories.every(item => item && typeof item.repository === 'string' &&
+                                    /^[\w.-]+\/[\w.-]+$/.test(item.repository) &&
+                                    Number.isSafeInteger(item.weekly_stars) && item.weekly_stars >= 0)) continue;
+                            data = candidate;
+                            break;
+                        } catch {
+                            // The bundled snapshot can still load if the primary source is unavailable.
+                        }
+                    }
+                    if (!data) {
+                        status.textContent = '暂时无法读取榜单，可以打开上方的 GitHub 官方周榜。';
+                        return;
+                    }
+                    const number = new Intl.NumberFormat('zh-CN');
+                    const time = new Intl.DateTimeFormat('zh-CN', {
+                        timeZone: 'Asia/Shanghai', dateStyle: 'short', timeStyle: 'short',
+                    });
+                    status.textContent = '最近更新（北京时间） ' + time.format(new Date(data.collected_at));
+                    for (const item of data.repositories) {
+                        const row = document.createElement('li');
+                        const link = document.createElement('a');
+                        link.href = 'https://github.com/' + item.repository;
+                        link.textContent = item.repository;
+                        link.target = '_blank';
+                        link.rel = 'noopener noreferrer';
+                        row.append(link, ' · 本周新增 ' + number.format(item.weekly_stars) + ' Star');
+                        list.append(row);
+                    }
+                })();
+            </script>
             <section class="gitstart-section" id="ai-coding" aria-labelledby="ai-coding-title">
                 <h2 id="ai-coding-title">AI 编程出海</h2>
                 <p>用 AI 做出第一个网站，发布后开始学搜索获客。</p>
