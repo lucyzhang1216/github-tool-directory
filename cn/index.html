@@ -53,6 +53,19 @@
     <meta name="twitter:title" content="WebStack - 收集国内外优秀设计网站、UI设计资源网站、灵感创意网站、素材资源网站，定时更新分享优质产品设计书签。www.webstack.cc">
     <meta name="twitter:description" content="UI设计,UI设计素材,设计导航,网址导航,设计资源,创意导航,创意网站导航,设计师网址大全,设计素材大全,设计师导航,UI设计资源,优秀UI设计欣赏,设计师导航,设计师网址大全,设计师网址导航,产品经理网址导航,交互设计师网址导航,www.webstack.cc">
     <meta name="twitter:image" content="http://www.webstack.cc/assets/images/webstack_banner_cn.png">
+    <style>
+        #main-menu > li:not(.gitstart-nav-item) { display: none; }
+        .gitstart-section { margin: 30px 0 36px; scroll-margin-top: 30px; }
+        .gitstart-section h2 { margin-bottom: 8px; }
+        .gitstart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 16px; }
+        .gitstart-card { display: block; min-width: 0; padding: 18px; border: 1px solid #d9e2eb; border-radius: 6px; background: #fff; color: #273341; }
+        .gitstart-card:hover, .gitstart-card:focus-visible { border-color: #1268b3; color: #1268b3; }
+        .gitstart-card strong, .gitstart-card span { display: block; }
+        .gitstart-card strong { margin-bottom: 6px; }
+        .gitstart-card span { color: #536172; line-height: 1.55; }
+        .gitstart-archive { margin: 24px 0; }
+        .gitstart-archive > summary { cursor: pointer; color: #536172; padding: 10px 0; }
+    </style>
 </head>
 
 <body class="page-body">
@@ -80,6 +93,9 @@
                     </div>
                 </header>
                 <ul id="main-menu" class="main-menu">
+                    <li class="gitstart-nav-item"><a href="#ai-coding" class="smooth"><i class="linecons-tag"></i><span class="title">AI 编程出海</span></a></li>
+                    <li class="gitstart-nav-item"><a href="#overseas-social" class="smooth"><i class="linecons-tag"></i><span class="title">海外社媒</span></a></li>
+                    <li class="gitstart-nav-item"><a href="#ai-club" class="smooth"><i class="linecons-tag"></i><span class="title">AI 俱乐部</span></a></li>
                     <li>
                         <a href="#常用推荐" class="smooth">
                             <i class="linecons-star"></i>
@@ -323,7 +339,67 @@
 
             </nav>
             <h1>GitStart Hub</h1>
-            <p>帮出海建站新手找到好上手的 GitHub 开源工具。</p>
+            <p>给中文新手的 AI 编程出海、海外社媒和学习社区导航。</p>
+            <section class="gitstart-section" id="ai-coding" aria-labelledby="ai-coding-title">
+                <h2 id="ai-coding-title">AI 编程出海</h2>
+                <p>用 AI 做出第一个网站，发布后开始学搜索获客。</p>
+                <div class="gitstart-grid">
+                    <a class="gitstart-card" href="https://learn.chatgpt.com/docs/quickstart?setup=app" target="_blank" rel="noopener noreferrer">
+                        <strong>Codex</strong>
+                        <span>用 AI 搭第一个页面。先做一个标题、一段介绍和一个主按钮。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://docs.github.com/zh/pages/quickstart" target="_blank" rel="noopener noreferrer">
+                        <strong>GitHub Pages</strong>
+                        <span>把静态网页发布成一个可分享的网址。先学从仓库分支部署。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-cn" target="_blank" rel="noopener noreferrer">
+                        <strong>Google SEO 入门指南</strong>
+                        <span>先检查网页标题、正文和内部链接，让访客和搜索引擎看懂页面。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">
+                        <strong>OpenUI</strong>
+                        <span>让 AI 回答以可操作的表格或表单显示。先看官方示例。</span>
+                    </a>
+                </div>
+            </section>
+            <section class="gitstart-section" id="overseas-social" aria-labelledby="overseas-social-title">
+                <h2 id="overseas-social-title">海外社媒</h2>
+                <p>找海外用户的真实问题，记录建站进度，演示产品。</p>
+                <div class="gitstart-grid">
+                    <a class="gitstart-card" href="https://support.reddithelp.com/hc/en-us/articles/19695647891988-How-does-Reddit-search-work" target="_blank" rel="noopener noreferrer">
+                        <strong>Reddit</strong>
+                        <span>搜一个产品关键词，记下三条用户反复提到的实际问题。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://help.x.com/en/using-x/how-to-post" target="_blank" rel="noopener noreferrer">
+                        <strong>X</strong>
+                        <span>先写一条英文建站进度，放一张截图，说清这次解决了什么。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://support.google.com/youtube/answer/57407?hl=zh-Hans" target="_blank" rel="noopener noreferrer">
+                        <strong>YouTube</strong>
+                        <span>录一段 60 秒的产品演示，按「问题、操作、结果」来讲。</span>
+                    </a>
+                </div>
+            </section>
+            <section class="gitstart-section" id="ai-club" aria-labelledby="ai-club-title">
+                <h2 id="ai-club-title">AI 俱乐部</h2>
+                <p>按语言、主题和参与方式找到适合自己的 AI 学习社区。</p>
+                <div class="gitstart-grid">
+                    <a class="gitstart-card" href="https://www.datawhale.cn/static/about/index.html" target="_blank" rel="noopener noreferrer">
+                        <strong>Datawhale</strong>
+                        <span>中文 AI 开源学习社区。先看公开学习资料，跟做一个入门练习。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://www.zsxq.com/group/15552545485212" target="_blank" rel="noopener noreferrer">
+                        <strong>AI 破局俱乐部</strong>
+                        <span>中文 AI 实战社群，会员付费。先看官方公开介绍和参与方式。</span>
+                    </a>
+                    <a class="gitstart-card" href="https://huggingface.co/docs/hub/en/repositories-pull-requests-discussions" target="_blank" rel="noopener noreferrer">
+                        <strong>Hugging Face 社区</strong>
+                        <span>英文开源社区。先看一个项目的 Discussions，学怎么描述问题和复现步骤。</span>
+                    </a>
+                </div>
+            </section>
+            <details class="gitstart-archive">
+                <summary>展开 WebStack 模板资源</summary>
             <!-- 常用推荐 -->
             <h4 class="text-gray"><i class="linecons-tag" style="margin-right: 7px;" id="常用推荐"></i>AI 编程</h4>
             <div class="row">
@@ -4210,6 +4286,7 @@
             </div>
             <br />
             <!--END UED团队 -->
+            </details>
             <!-- Main Footer -->
             <!-- Choose between footer styles: "footer-type-1" or "footer-type-2" -->
             <!-- Add class "sticky" to  always stick the footer to the end of page (if page contents is small) -->
