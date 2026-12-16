@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-16T00:38:46+00:00",
+  "collected_at": "2026-12-16T15:33:48+00:00",
   "repositories": [
     {
       "repository": "mksglu/context-mode",
@@ -11,12 +11,20 @@
       "weekly_stars": 5745
     },
     {
-      "repository": "magnitudedev/magnitude",
-      "weekly_stars": 7804
+      "repository": "twobirdsfly/Hentai-Park",
+      "weekly_stars": 11968
     },
     {
       "repository": "langbot-app/LangBot",
       "weekly_stars": 5036
+    },
+    {
+      "repository": "MiniMax-AI/minimax-code",
+      "weekly_stars": 1218
+    },
+    {
+      "repository": "magnitudedev/magnitude",
+      "weekly_stars": 7804
     },
     {
       "repository": "koala73/worldmonitor",
@@ -27,20 +35,12 @@
       "weekly_stars": 3996
     },
     {
-      "repository": "RinDig/icm-architect",
-      "weekly_stars": 3050
-    },
-    {
-      "repository": "stablyai/orca",
-      "weekly_stars": 19879
-    },
-    {
       "repository": "jesdga95/basalt",
       "weekly_stars": 2937
     },
     {
-      "repository": "hindsightai/hindsight",
-      "weekly_stars": 8856
+      "repository": "KKKKhazix/khazix-skills",
+      "weekly_stars": 1038
     }
   ]
 }
