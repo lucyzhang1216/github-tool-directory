@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-14T11:35:57+00:00",
+  "collected_at": "2026-12-16T00:38:46+00:00",
   "repositories": [
     {
-      "repository": "magnitudedev/magnitude",
-      "weekly_stars": 8800
-    },
-    {
       "repository": "mksglu/context-mode",
-      "weekly_stars": 3596
-    },
-    {
-      "repository": "langbot-app/LangBot",
-      "weekly_stars": 4981
-    },
-    {
-      "repository": "RinDig/icm-architect",
-      "weekly_stars": 5251
+      "weekly_stars": 5826
     },
     {
       "repository": "BitterSecurity/Decepticon",
-      "weekly_stars": 3924
+      "weekly_stars": 5745
     },
     {
-      "repository": "jesdga95/basalt",
-      "weekly_stars": 3397
+      "repository": "magnitudedev/magnitude",
+      "weekly_stars": 7804
+    },
+    {
+      "repository": "langbot-app/LangBot",
+      "weekly_stars": 5036
     },
     {
       "repository": "koala73/worldmonitor",
-      "weekly_stars": 2340
-    },
-    {
-      "repository": "stablyai/orca",
-      "weekly_stars": 19830
-    },
-    {
-      "repository": "Niko1221/Strata",
-      "weekly_stars": 9653
+      "weekly_stars": 3337
     },
     {
       "repository": "PurpleDoubleD/locally-uncensored",
-      "weekly_stars": 3362
+      "weekly_stars": 3996
+    },
+    {
+      "repository": "RinDig/icm-architect",
+      "weekly_stars": 3050
+    },
+    {
+      "repository": "stablyai/orca",
+      "weekly_stars": 19879
+    },
+    {
+      "repository": "jesdga95/basalt",
+      "weekly_stars": 2937
+    },
+    {
+      "repository": "hindsightai/hindsight",
+      "weekly_stars": 8856
     }
   ]
 }
