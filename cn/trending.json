@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-17T11:11:04+00:00",
+  "collected_at": "2026-12-18T10:43:15+00:00",
   "repositories": [
     {
       "repository": "BitterSecurity/Decepticon",
-      "weekly_stars": 7756
+      "weekly_stars": 8324
     },
     {
       "repository": "twobirdsfly/Hentai-Park",
-      "weekly_stars": 12710
+      "weekly_stars": 13305
     },
     {
       "repository": "mksglu/context-mode",
-      "weekly_stars": 6499
+      "weekly_stars": 6461
     },
     {
       "repository": "langbot-app/LangBot",
-      "weekly_stars": 5035
+      "weekly_stars": 4378
     },
     {
       "repository": "magnitudedev/magnitude",
-      "weekly_stars": 6972
+      "weekly_stars": 5835
     },
     {
       "repository": "koala73/worldmonitor",
-      "weekly_stars": 3507
+      "weekly_stars": 3418
     },
     {
       "repository": "openai/plugins",
-      "weekly_stars": 907
+      "weekly_stars": 2209
     },
     {
       "repository": "MiniMax-AI/minimax-code",
-      "weekly_stars": 1071
+      "weekly_stars": 940
     },
     {
       "repository": "KKKKhazix/khazix-skills",
-      "weekly_stars": 1082
+      "weekly_stars": 952
     },
     {
       "repository": "shanraisshan/claude-code-best-practice",
-      "weekly_stars": 1319
+      "weekly_stars": 2256
     }
   ]
 }
