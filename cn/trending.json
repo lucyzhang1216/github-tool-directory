@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-19T10:14:33+00:00",
+  "collected_at": "2026-12-20T10:19:55+00:00",
   "repositories": [
     {
       "repository": "BitterSecurity/Decepticon",
-      "weekly_stars": 8898
+      "weekly_stars": 9188
     },
     {
       "repository": "twobirdsfly/Hentai-Park",
-      "weekly_stars": 12361
-    },
-    {
-      "repository": "mksglu/context-mode",
-      "weekly_stars": 6346
+      "weekly_stars": 11441
     },
     {
       "repository": "openai/plugins",
-      "weekly_stars": 3250
+      "weekly_stars": 3634
     },
     {
-      "repository": "langbot-app/LangBot",
-      "weekly_stars": 3197
-    },
-    {
-      "repository": "Ray-lea/Argus",
-      "weekly_stars": 11510
-    },
-    {
-      "repository": "zed-industries/gpui",
-      "weekly_stars": 2593
+      "repository": "mksglu/context-mode",
+      "weekly_stars": 5515
     },
     {
       "repository": "shanraisshan/claude-code-best-practice",
-      "weekly_stars": 3360
+      "weekly_stars": 4166
     },
     {
-      "repository": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "weekly_stars": 293
+      "repository": "Ray-lea/Argus",
+      "weekly_stars": 11610
+    },
+    {
+      "repository": "langbot-app/LangBot",
+      "weekly_stars": 2531
     },
     {
       "repository": "magnitudedev/magnitude",
-      "weekly_stars": 4978
+      "weekly_stars": 4755
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
+      "weekly_stars": 3944
+    },
+    {
+      "repository": "shiyu-coder/Kronos",
+      "weekly_stars": 1443
     }
   ]
 }
