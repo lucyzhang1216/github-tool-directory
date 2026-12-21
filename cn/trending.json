@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-20T10:19:55+00:00",
+  "collected_at": "2026-12-21T12:11:43+00:00",
   "repositories": [
     {
       "repository": "BitterSecurity/Decepticon",
-      "weekly_stars": 9188
+      "weekly_stars": 9491
     },
     {
-      "repository": "twobirdsfly/Hentai-Park",
-      "weekly_stars": 11441
+      "repository": "Leonxlnx/cinetic",
+      "weekly_stars": 4287
     },
     {
       "repository": "openai/plugins",
-      "weekly_stars": 3634
-    },
-    {
-      "repository": "mksglu/context-mode",
-      "weekly_stars": 5515
+      "weekly_stars": 3746
     },
     {
       "repository": "shanraisshan/claude-code-best-practice",
-      "weekly_stars": 4166
+      "weekly_stars": 4495
+    },
+    {
+      "repository": "twobirdsfly/Hentai-Park",
+      "weekly_stars": 10070
     },
     {
       "repository": "Ray-lea/Argus",
-      "weekly_stars": 11610
+      "weekly_stars": 11319
     },
     {
-      "repository": "langbot-app/LangBot",
-      "weekly_stars": 2531
+      "repository": "google-gemini/gemini-skills",
+      "weekly_stars": 2090
+    },
+    {
+      "repository": "deepseek-ai/3FS",
+      "weekly_stars": 419
+    },
+    {
+      "repository": "mattpocock/skills",
+      "weekly_stars": 7773
     },
     {
       "repository": "magnitudedev/magnitude",
-      "weekly_stars": 4755
-    },
-    {
-      "repository": "NousResearch/hermes-agent",
-      "weekly_stars": 3944
-    },
-    {
-      "repository": "shiyu-coder/Kronos",
-      "weekly_stars": 1443
+      "weekly_stars": 4510
     }
   ]
 }
