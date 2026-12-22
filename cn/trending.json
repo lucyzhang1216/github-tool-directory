@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-21T12:11:43+00:00",
+  "collected_at": "2026-12-22T11:57:30+00:00",
   "repositories": [
     {
-      "repository": "BitterSecurity/Decepticon",
-      "weekly_stars": 9491
-    },
-    {
       "repository": "Leonxlnx/cinetic",
-      "weekly_stars": 4287
+      "weekly_stars": 6203
     },
     {
       "repository": "openai/plugins",
-      "weekly_stars": 3746
+      "weekly_stars": 3891
     },
     {
       "repository": "shanraisshan/claude-code-best-practice",
-      "weekly_stars": 4495
+      "weekly_stars": 4857
     },
     {
-      "repository": "twobirdsfly/Hentai-Park",
-      "weekly_stars": 10070
-    },
-    {
-      "repository": "Ray-lea/Argus",
-      "weekly_stars": 11319
-    },
-    {
-      "repository": "google-gemini/gemini-skills",
-      "weekly_stars": 2090
+      "repository": "BitterSecurity/Decepticon",
+      "weekly_stars": 8514
     },
     {
       "repository": "deepseek-ai/3FS",
-      "weekly_stars": 419
+      "weekly_stars": 830
     },
     {
-      "repository": "mattpocock/skills",
-      "weekly_stars": 7773
+      "repository": "danieldaeschle/rusty-teams",
+      "weekly_stars": 2750
     },
     {
-      "repository": "magnitudedev/magnitude",
-      "weekly_stars": 4510
+      "repository": "Ray-lea/Argus",
+      "weekly_stars": 11237
+    },
+    {
+      "repository": "google-gemini/gemini-skills",
+      "weekly_stars": 2247
+    },
+    {
+      "repository": "twobirdsfly/Hentai-Park",
+      "weekly_stars": 9060
+    },
+    {
+      "repository": "fastrepl/anarlog",
+      "weekly_stars": 2079
     }
   ]
 }
