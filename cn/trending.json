@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-22T11:57:30+00:00",
+  "collected_at": "2026-12-23T11:44:18+00:00",
   "repositories": [
     {
       "repository": "Leonxlnx/cinetic",
-      "weekly_stars": 6203
+      "weekly_stars": 8028
     },
     {
       "repository": "openai/plugins",
-      "weekly_stars": 3891
+      "weekly_stars": 3920
     },
     {
       "repository": "shanraisshan/claude-code-best-practice",
-      "weekly_stars": 4857
+      "weekly_stars": 5211
     },
     {
       "repository": "BitterSecurity/Decepticon",
-      "weekly_stars": 8514
+      "weekly_stars": 7614
     },
     {
       "repository": "deepseek-ai/3FS",
-      "weekly_stars": 830
+      "weekly_stars": 1383
     },
     {
       "repository": "danieldaeschle/rusty-teams",
-      "weekly_stars": 2750
+      "weekly_stars": 2253
     },
     {
       "repository": "Ray-lea/Argus",
-      "weekly_stars": 11237
+      "weekly_stars": 11708
     },
     {
       "repository": "google-gemini/gemini-skills",
-      "weekly_stars": 2247
+      "weekly_stars": 2379
     },
     {
       "repository": "twobirdsfly/Hentai-Park",
-      "weekly_stars": 9060
+      "weekly_stars": 7768
     },
     {
       "repository": "fastrepl/anarlog",
-      "weekly_stars": 2079
+      "weekly_stars": 2823
     }
   ]
 }
