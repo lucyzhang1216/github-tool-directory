@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-24T11:50:00+00:00",
+  "collected_at": "2026-12-25T11:43:27+00:00",
   "repositories": [
     {
       "repository": "Leonxlnx/cinetic",
-      "weekly_stars": 9219
+      "weekly_stars": 9476
     },
     {
       "repository": "deepseek-ai/3FS",
-      "weekly_stars": 1847
-    },
-    {
-      "repository": "fastrepl/anarlog",
-      "weekly_stars": 3416
-    },
-    {
-      "repository": "shanraisshan/claude-code-best-practice",
-      "weekly_stars": 4733
+      "weekly_stars": 2094
     },
     {
       "repository": "kalil0321/reverse-api-engineer",
-      "weekly_stars": 2748
+      "weekly_stars": 3416
     },
     {
-      "repository": "google-gemini/gemini-skills",
-      "weekly_stars": 2498
+      "repository": "fastrepl/anarlog",
+      "weekly_stars": 3757
     },
     {
-      "repository": "openai/plugins",
-      "weekly_stars": 3459
+      "repository": "shanraisshan/claude-code-best-practice",
+      "weekly_stars": 3798
     },
     {
-      "repository": "Ray-lea/Argus",
-      "weekly_stars": 11651
+      "repository": "NVIDIA/garak",
+      "weekly_stars": 2487
     },
     {
       "repository": "HKUDS/Vibe-Trading",
-      "weekly_stars": 2785
+      "weekly_stars": 3183
     },
     {
       "repository": "sickn33/agentic-awesome-skills",
-      "weekly_stars": 2983
+      "weekly_stars": 3231
+    },
+    {
+      "repository": "Ray-lea/Argus",
+      "weekly_stars": 11887
+    },
+    {
+      "repository": "immich-app/immich",
+      "weekly_stars": 2210
     }
   ]
 }
