@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-26T11:12:34+00:00",
+  "collected_at": "2026-12-27T11:22:17+00:00",
   "repositories": [
     {
       "repository": "google/GNM",
-      "weekly_stars": 7767
+      "weekly_stars": 7764
+    },
+    {
+      "repository": "openhackai/OpenHack",
+      "weekly_stars": 3738
     },
     {
       "repository": "Leonxlnx/cinetic",
-      "weekly_stars": 9306
-    },
-    {
-      "repository": "kalil0321/reverse-api-engineer",
-      "weekly_stars": 4978
-    },
-    {
-      "repository": "deepseek-ai/3FS",
-      "weekly_stars": 2137
-    },
-    {
-      "repository": "fastrepl/anarlog",
-      "weekly_stars": 4169
-    },
-    {
-      "repository": "NVIDIA/garak",
-      "weekly_stars": 2675
-    },
-    {
-      "repository": "HKUDS/Vibe-Trading",
-      "weekly_stars": 3482
-    },
-    {
-      "repository": "sickn33/agentic-awesome-skills",
-      "weekly_stars": 3351
+      "weekly_stars": 8807
     },
     {
       "repository": "Thysrael/Horizon",
-      "weekly_stars": 2685
+      "weekly_stars": 2691
     },
     {
-      "repository": "immich-app/immich",
-      "weekly_stars": 2295
+      "repository": "deepseek-ai/3FS",
+      "weekly_stars": 2021
+    },
+    {
+      "repository": "kalil0321/reverse-api-engineer",
+      "weekly_stars": 6164
+    },
+    {
+      "repository": "fastrepl/anarlog",
+      "weekly_stars": 3827
+    },
+    {
+      "repository": "sickn33/agentic-awesome-skills",
+      "weekly_stars": 3392
+    },
+    {
+      "repository": "HKUDS/Vibe-Trading",
+      "weekly_stars": 3586
+    },
+    {
+      "repository": "mlflow/mlflow",
+      "weekly_stars": 1207
     }
   ]
 }
