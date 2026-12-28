@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-27T11:22:17+00:00",
+  "collected_at": "2026-12-28T13:34:48+00:00",
   "repositories": [
     {
-      "repository": "google/GNM",
-      "weekly_stars": 7764
-    },
-    {
-      "repository": "openhackai/OpenHack",
-      "weekly_stars": 3738
-    },
-    {
-      "repository": "Leonxlnx/cinetic",
-      "weekly_stars": 8807
-    },
-    {
       "repository": "Thysrael/Horizon",
-      "weekly_stars": 2691
+      "weekly_stars": 4365
     },
     {
-      "repository": "deepseek-ai/3FS",
-      "weekly_stars": 2021
+      "repository": "google/GNM",
+      "weekly_stars": 6797
     },
     {
       "repository": "kalil0321/reverse-api-engineer",
-      "weekly_stars": 6164
+      "weekly_stars": 7331
+    },
+    {
+      "repository": "Leonxlnx/cinetic",
+      "weekly_stars": 8024
+    },
+    {
+      "repository": "deepseek-ai/3FS",
+      "weekly_stars": 2004
+    },
+    {
+      "repository": "openhackai/OpenHack",
+      "weekly_stars": 3707
     },
     {
       "repository": "fastrepl/anarlog",
-      "weekly_stars": 3827
-    },
-    {
-      "repository": "sickn33/agentic-awesome-skills",
-      "weekly_stars": 3392
+      "weekly_stars": 3474
     },
     {
       "repository": "HKUDS/Vibe-Trading",
-      "weekly_stars": 3586
+      "weekly_stars": 3217
+    },
+    {
+      "repository": "hacksider/Deep-Live-Cam",
+      "weekly_stars": 2940
     },
     {
       "repository": "mlflow/mlflow",
-      "weekly_stars": 1207
+      "weekly_stars": 1320
     }
   ]
 }
