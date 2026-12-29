@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-28T13:34:48+00:00",
+  "collected_at": "2026-12-29T12:56:32+00:00",
   "repositories": [
     {
       "repository": "Thysrael/Horizon",
-      "weekly_stars": 4365
+      "weekly_stars": 6163
     },
     {
-      "repository": "google/GNM",
-      "weekly_stars": 6797
+      "repository": "NVIDIA/NOCA",
+      "weekly_stars": 7304
     },
     {
       "repository": "kalil0321/reverse-api-engineer",
-      "weekly_stars": 7331
+      "weekly_stars": 7825
     },
     {
-      "repository": "Leonxlnx/cinetic",
-      "weekly_stars": 8024
-    },
-    {
-      "repository": "deepseek-ai/3FS",
-      "weekly_stars": 2004
-    },
-    {
-      "repository": "openhackai/OpenHack",
-      "weekly_stars": 3707
-    },
-    {
-      "repository": "fastrepl/anarlog",
-      "weekly_stars": 3474
-    },
-    {
-      "repository": "HKUDS/Vibe-Trading",
-      "weekly_stars": 3217
+      "repository": "0x0funky/agent-sprite-forge",
+      "weekly_stars": 3153
     },
     {
       "repository": "hacksider/Deep-Live-Cam",
-      "weekly_stars": 2940
+      "weekly_stars": 2978
+    },
+    {
+      "repository": "Leonxlnx/cinetic",
+      "weekly_stars": 6968
+    },
+    {
+      "repository": "google/GNM",
+      "weekly_stars": 5340
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "weekly_stars": 8272
     },
     {
       "repository": "mlflow/mlflow",
-      "weekly_stars": 1320
+      "weekly_stars": 1426
+    },
+    {
+      "repository": "fastrepl/anarlog",
+      "weekly_stars": 2923
     }
   ]
 }
