@@ -1,46 +1,46 @@
 {
   "source": "https://github.com/trending?since=weekly",
-  "collected_at": "2026-12-30T12:08:12+00:00",
+  "collected_at": "2026-12-31T12:37:32+00:00",
   "repositories": [
     {
       "repository": "Thysrael/Horizon",
-      "weekly_stars": 7285
+      "weekly_stars": 8288
     },
     {
       "repository": "0x0funky/agent-sprite-forge",
-      "weekly_stars": 5225
+      "weekly_stars": 7338
     },
     {
       "repository": "kalil0321/reverse-api-engineer",
-      "weekly_stars": 8120
-    },
-    {
-      "repository": "NVIDIA/NOCA",
-      "weekly_stars": 7007
-    },
-    {
-      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "weekly_stars": 8920
-    },
-    {
-      "repository": "Panniantong/Agent-Reach",
-      "weekly_stars": 6938
+      "weekly_stars": 7506
     },
     {
       "repository": "opendatalab/MinerU",
-      "weekly_stars": 3455
+      "weekly_stars": 3770
     },
     {
-      "repository": "sergebulaev/linkedin-skills",
-      "weekly_stars": 2594
+      "repository": "Panniantong/Agent-Reach",
+      "weekly_stars": 8092
     },
     {
-      "repository": "hacksider/Deep-Live-Cam",
-      "weekly_stars": 2906
+      "repository": "BitterSecurity/Decepticon",
+      "weekly_stars": 8483
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "weekly_stars": 8594
     },
     {
       "repository": "anhao/ai-pose-gallery-zh",
-      "weekly_stars": 2195
+      "weekly_stars": 2377
+    },
+    {
+      "repository": "sergebulaev/linkedin-skills",
+      "weekly_stars": 2790
+    },
+    {
+      "repository": "shinyobjectz/raea",
+      "weekly_stars": 2202
     }
   ]
 }
